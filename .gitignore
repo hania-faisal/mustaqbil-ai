@@ -1,0 +1,6 @@
+.env
+**pycache**/
+*.pyc
+.DS_Store
+tmp/
+vector_db/
